@@ -8,5 +8,25 @@
                 "D": "Sets"
         },
         "Card_answer": "B"
+    },
+    {
+        "Question": "What does JSON stand for?",
+        "Answers": {
+            "A": "Java Source Object Notation",
+            "B": "Java Structured Object Notation",
+            "C": "Java Syntax Object Notation",
+            "D": "JavaScript Object Notation"
+        },
+        "Card_answer": "D"
+    },
+    {
+        "Question": "Which keyword is used to define a function in Python?",
+        "Answers": {
+            "A": "func",
+            "B": "define",
+            "C": "def",
+            "D": "function"
+        },
+        "Card_answer": "C"
     }
 ]
