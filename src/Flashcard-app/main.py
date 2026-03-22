@@ -5,7 +5,7 @@ def main():
     menu()
 
     while True:
-        command = input("Enter command: ")
+        command = input("Enter command (1-2): ")
 
         if command == "1":
             new_flashcard()

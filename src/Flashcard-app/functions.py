@@ -21,7 +21,7 @@ def new_flashcard():
     for option, text in card["Answers"].items():
         print(f"{option}. {text}")
 
-    user_answer = input("Enter answer: ")
+    user_answer = input("Enter answer: ").upper()
     if user_answer == card_answer:
         print("\nCorrect!\n")
     else:
