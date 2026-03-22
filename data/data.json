@@ -1,0 +1,12 @@
+[
+    {
+        "Question": "What data type is immutable?",
+        "Answers": {
+                "A": "lists",
+                "B": "Tuples",
+                "C": "Dictionaries",
+                "D": "Sets"
+        },
+        "Card_answer": "B"
+    }
+]
